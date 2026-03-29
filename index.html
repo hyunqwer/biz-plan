@@ -1,0 +1,538 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>모텔 운영 전환 계획 보고서</title>
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --paper:#ffffff;
+      --ink:#1f2937;
+      --sub:#4b5563;
+      --line:#dbe2ea;
+      --accent:#1f4e79;
+      --accent-2:#2f6ea3;
+      --soft:#eef5fb;
+      --warn:#fff7e8;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+      background:var(--bg);
+      color:var(--ink);
+      line-height:1.7;
+    }
+    .wrap{
+      max-width:1100px;
+      margin:32px auto;
+      padding:24px;
+    }
+    .report{
+      background:var(--paper);
+      border:1px solid var(--line);
+      border-radius:18px;
+      overflow:hidden;
+      box-shadow:0 12px 40px rgba(15,23,42,.06);
+    }
+    .hero{
+      padding:40px 42px 28px;
+      background:linear-gradient(135deg, #1f4e79 0%, #2f6ea3 100%);
+      color:white;
+    }
+    .hero h1{
+      margin:0 0 10px;
+      font-size:34px;
+      line-height:1.25;
+      letter-spacing:-.02em;
+    }
+    .hero p{
+      margin:0;
+      opacity:.94;
+      font-size:16px;
+    }
+    .meta{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:12px;
+      margin-top:24px;
+    }
+    .meta .box{
+      background:rgba(255,255,255,.12);
+      border:1px solid rgba(255,255,255,.18);
+      border-radius:14px;
+      padding:14px 16px;
+    }
+    .meta .label{
+      font-size:12px;
+      opacity:.85;
+      margin-bottom:4px;
+    }
+    .meta .value{
+      font-size:15px;
+      font-weight:700;
+    }
+    .content{
+      padding:34px 42px 42px;
+    }
+    h2{
+      margin:34px 0 14px;
+      color:var(--accent);
+      font-size:24px;
+      border-bottom:2px solid var(--line);
+      padding-bottom:8px;
+      letter-spacing:-.01em;
+    }
+    h3{
+      margin:24px 0 10px;
+      font-size:18px;
+      color:var(--accent-2);
+    }
+    p{margin:10px 0}
+    ul{
+      margin:8px 0 14px 0;
+      padding-left:20px;
+    }
+    li{margin:6px 0}
+    .lead{
+      background:var(--soft);
+      border:1px solid #d7e7f6;
+      border-radius:14px;
+      padding:18px 18px;
+      font-size:16px;
+    }
+    .highlight{
+      background:var(--warn);
+      border:1px solid #f3ddad;
+      border-radius:14px;
+      padding:16px 18px;
+    }
+    .grid-2{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:16px;
+    }
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin:12px 0 16px;
+      font-size:14px;
+    }
+    th, td{
+      border:1px solid var(--line);
+      padding:10px 12px;
+      vertical-align:top;
+    }
+    th{
+      background:#f8fafc;
+      text-align:left;
+      width:24%;
+    }
+    .pill{
+      display:inline-block;
+      padding:5px 10px;
+      background:#edf2ff;
+      border:1px solid #d7def8;
+      border-radius:999px;
+      font-size:12px;
+      font-weight:700;
+      color:#324b9a;
+      margin-right:6px;
+      margin-bottom:6px;
+    }
+    .timeline{
+      border-left:4px solid var(--accent);
+      padding-left:18px;
+      margin:14px 0 8px;
+    }
+    .step{
+      margin:0 0 18px;
+      padding:12px 14px;
+      background:#fbfdff;
+      border:1px solid var(--line);
+      border-radius:12px;
+    }
+    .step strong{
+      color:var(--accent);
+      display:block;
+      margin-bottom:6px;
+    }
+    .footer{
+      margin-top:34px;
+      padding-top:18px;
+      border-top:1px solid var(--line);
+      color:var(--sub);
+      font-size:13px;
+    }
+    @media (max-width:800px){
+      .meta, .grid-2{grid-template-columns:1fr}
+      .hero, .content{padding:24px}
+      .hero h1{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <article class="report">
+      <section class="hero">
+        <h1>모텔 운영 전환 계획 보고서</h1>
+        <p>어머니 수술 이후를 대비하여, 현재의 숙박업 운영 방식을 가족 중심 수기 운영에서 시스템 중심 반자동 운영 구조로 전환하기 위한 중장기 실행안</p>
+        <div class="meta">
+          <div class="box">
+            <div class="label">보고 목적</div>
+            <div class="value">가족 합의 및 단계적 전환 준비</div>
+          </div>
+          <div class="box">
+            <div class="label">핵심 방향</div>
+            <div class="value">전 객실 월방화 + 주말 집중 운영</div>
+          </div>
+          <div class="box">
+            <div class="label">최종 목표</div>
+            <div class="value">직장 대체 가능한 본업 사업화</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content">
+        <div class="lead">
+          본 보고서는 현재 어머니 1인 중심으로 운영 중인 모텔을, 향후 수술 이후에도 지속 가능하도록 재설계하기 위한 계획안이다.
+          핵심은 <strong>“사람이 버티는 운영”에서 “시스템이 돌아가는 운영”으로 전환</strong>하는 것이다.
+          단, 현재 즉시 강행하는 방식이 아니라 <strong>수술 전에는 준비, 수술 후에는 단계적 전환</strong>을 원칙으로 한다.
+        </div>
+
+        <h2>1. 현재 운영 현황</h2>
+        <table>
+          <tr>
+            <th>객실 수</th>
+            <td>총 20실</td>
+          </tr>
+          <tr>
+            <th>이용 형태</th>
+            <td>장기숙박 17실, 일일방(대실 가능) 3실</td>
+          </tr>
+          <tr>
+            <th>평균 요금</th>
+            <td>1인 월 50~55만원, 2인 월 70~90만원, 평균 월세 약 60만원 수준</td>
+          </tr>
+          <tr>
+            <th>공실률</th>
+            <td>약 15% 내외</td>
+          </tr>
+          <tr>
+            <th>입주자 유형</th>
+            <td>저소득층 &gt; 근로자 &gt; 장기출장자 순</td>
+          </tr>
+          <tr>
+            <th>객실 특성</th>
+            <td>전 객실 개인 화장실 포함, 주변 모텔 대비 방이 큰 편, 침대/가구/냉장고/TV 상태는 중간 수준</td>
+          </tr>
+          <tr>
+            <th>청소 운영</th>
+            <td>월방 기본 월 1회, 일부 객실은 월 4회 수준으로 추가 청소</td>
+          </tr>
+        </table>
+
+        <h2>2. 현 구조의 강점과 문제점</h2>
+        <div class="grid-2">
+          <div class="highlight">
+            <h3>강점</h3>
+            <ul>
+              <li>이미 월방 중심 구조가 상당 부분 형성되어 있음</li>
+              <li>전 객실 욕실 포함, 방 크기가 큰 편이라 장기 거주형 포지션이 가능함</li>
+              <li>숙소형 자산으로서 현금흐름 기반이 이미 존재함</li>
+              <li>향후 본업 사업으로 전환할 수 있는 실물 기반 자산임</li>
+            </ul>
+          </div>
+          <div class="highlight">
+            <h3>문제점</h3>
+            <ul>
+              <li>현재 운영은 어머니의 노동과 판단에 크게 의존함</li>
+              <li>청소, 응대, 수금, 민원 처리가 시스템이 아닌 사람 중심으로 이루어짐</li>
+              <li>일일방 운영이 전체 관리 복잡도를 증가시키고 있음</li>
+              <li>현재 방식으로는 어머니가 손을 떼는 순간 운영 공백이 발생할 가능성이 큼</li>
+            </ul>
+          </div>
+        </div>
+
+        <h2>3. 핵심 판단</h2>
+        <p>현재 모텔은 전통적인 숙박업보다는 이미 <strong>“준월세형 장기숙소”</strong>에 가까운 구조다. 따라서 향후 운영 방향은 일반 모텔처럼 객실 회전율을 높이는 방식보다, 장기 거주형 운영을 단순화하고 시스템화하는 방향이 적합하다.</p>
+        <p>특히 지역 특성상 고객을 강하게 선별할 경우 공실 위험이 커질 수 있으므로, 고객군을 급격히 바꾸기보다 <strong>같은 고객군을 더 적은 노동으로 관리할 수 있도록 운영 방식 자체를 바꾸는 것</strong>이 현실적이다.</p>
+
+        <h2>4. 목표 운영 모델</h2>
+        <p><span class="pill">전 객실 월방화</span><span class="pill">평일 무운영</span><span class="pill">주말 집중 운영</span><span class="pill">카톡 비대면 응대</span><span class="pill">입금 기반 처리</span><span class="pill">청소 신청제</span></p>
+
+        <h3>목표 모델 정의</h3>
+        <p><strong>“주말 집중형 무인 월세 숙소”</strong></p>
+        <ul>
+          <li>모든 객실을 장기숙박 중심으로 전환</li>
+          <li>평일에는 시스템이 운영하고, 사람은 최소한만 개입</li>
+          <li>주말에 청소·점검·민원 처리·공실 정리 등 핵심 업무를 일괄 수행</li>
+          <li>입주, 문의, 청소 신청, 수금은 모두 비대면 구조로 전환</li>
+        </ul>
+
+        <h2>5. 왜 지금 당장 바꾸지 않는가</h2>
+        <p>현재는 어머니 혼자서 운영이 가능한 상태이며, 기존 고객 구조를 갑자기 바꾸거나 운영 원칙을 강하게 변경할 경우 가족 간 갈등과 현장 혼선이 커질 수 있다.</p>
+        <p>따라서 지금 단계의 목표는 “즉시 개편”이 아니라 <strong>“수술 이후를 대비한 준비”</strong>이다. 다시 말해, 지금은 운영 철학을 정리하고 문서화하며, 이후 실제 전환이 가능한 기반을 만드는 시기다.</p>
+
+        <h2>6. 단계별 전환 로드맵</h2>
+        <div class="timeline">
+          <div class="step">
+            <strong>1단계. 준비 단계 (현재 ~ 수술 전)</strong>
+            운영 구조를 흔들지 않고, 현재 업무를 정리하고 향후 사용할 문서와 시스템을 준비한다.
+            <ul>
+              <li>운영 업무 리스트 정리</li>
+              <li>입주 안내문, 운영 규칙, 카톡 자동응답 문구 작성</li>
+              <li>향후 사용할 수금 방식 검토</li>
+              <li>청소 신청제 구조 설계</li>
+            </ul>
+          </div>
+          <div class="step">
+            <strong>2단계. 전환 단계 (수술 직후 ~ 약 3개월)</strong>
+            어머니의 노동을 줄이기 위해, 운영 방식을 내 중심으로 점진 전환한다.
+            <ul>
+              <li>전 객실 월방 중심 운영으로 재편</li>
+              <li>전화 응대 축소, 카카오톡 문의 중심 전환</li>
+              <li>입금 확인 후 입주 처리 구조 적용</li>
+              <li>청소를 주말 신청제·유료화 형태로 전환</li>
+            </ul>
+          </div>
+          <div class="step">
+            <strong>3단계. 안정화 단계 (전환 후 3~6개월)</strong>
+            예외 없이 규칙대로 운영되도록 기준을 고정한다.
+            <ul>
+              <li>반복 문제 객실 및 민원 패턴 정리</li>
+              <li>가격 구조 및 청소 요금 기준 정리</li>
+              <li>수금 체계 정착</li>
+              <li>주말 집중 운영 루틴 확립</li>
+            </ul>
+          </div>
+          <div class="step">
+            <strong>4단계. 본업화 단계 (6개월 이후)</strong>
+            운영이 안정화되면 직장 대체 가능한 본업 사업으로 판단한다.
+            <ul>
+              <li>월 안정 수익 확인</li>
+              <li>노동시간 대비 수익성 검토</li>
+              <li>향후 추가 확장 또는 건물 활용 전략 검토</li>
+            </ul>
+          </div>
+        </div>
+
+        <h2>7. 실제 운영 방식(안)</h2>
+        <table>
+          <tr>
+            <th>문의</th>
+            <td>전화 대신 카카오톡 중심. 저녁 시간에만 순차 응대. 기본 문의는 자동응답 문구 활용.</td>
+          </tr>
+          <tr>
+            <th>입주</th>
+            <td>비대면 중심. 조건 안내 후 입금 확인이 되면 입주 진행.</td>
+          </tr>
+          <tr>
+            <th>청소</th>
+            <td>기본 제공이 아닌 신청제. 주말에만 일괄 진행하는 구조로 전환.</td>
+          </tr>
+          <tr>
+            <th>수금</th>
+            <td>현금/카드 수기 방식에서 벗어나 계좌이체·자동이체·링크결제 중심으로 전환 검토.</td>
+          </tr>
+          <tr>
+            <th>민원</th>
+            <td>긴급 상황 외에는 카카오톡 접수 후 주말 또는 정해진 시간에 대응. 단, 소음·파손·연체 등은 기준에 따라 처리.</td>
+          </tr>
+          <tr>
+            <th>운영 시간</th>
+            <td>평일 주 1회 저녁 7~10시, 주말 토요일 저녁 7시 ~ 일요일 저녁 7시 집중 운영</td>
+          </tr>
+        </table>
+
+        <h2>8. 수금 체계 전환 방향</h2>
+        <p>현재의 현금/카드 수납 방식은 관리와 추적이 어렵고, 향후 본업 사업화 관점에서도 비효율적이다. 따라서 수금은 다음 방향으로 전환하는 것이 필요하다.</p>
+        <ul>
+          <li>기본: 계좌이체 중심</li>
+          <li>중기: 자동이체 또는 정기 결제 구조 검토</li>
+          <li>보조: 카카오페이/토스 등 링크결제 활용 가능성 검토</li>
+        </ul>
+        <p>핵심은 <strong>“입금이 확인되어야 서비스가 진행되는 구조”</strong>를 정착시키는 것이다.</p>
+
+        <h2>9. 청소 운영 전환 방향</h2>
+        <p>현재는 일부 객실에 대해 과도한 청소가 제공되고 있으며, 이 방식은 운영자의 체력과 시간을 크게 소모한다. 향후에는 아래 방향이 필요하다.</p>
+        <ul>
+          <li>기본 청소를 줄이고, 신청 고객 중심으로 운영</li>
+          <li>주말에만 일괄 청소하여 평일 부담 최소화</li>
+          <li>청소 횟수와 비용 기준을 명확히 공지</li>
+        </ul>
+        <p>이는 단순히 비용 절감이 아니라, 향후 내가 직접 운영할 수 있도록 업무 구조를 재설계하는 핵심 장치다.</p>
+
+        <h2>10. 예상 리스크와 대응 방향</h2>
+        <table>
+          <tr>
+            <th>공실 증가 우려</th>
+            <td>지역 특성상 고객 선별을 과도하게 할 경우 공실이 늘 수 있음. 따라서 고객군을 급격히 바꾸기보다 운영 방식을 먼저 바꾸는 접근이 적절함.</td>
+          </tr>
+          <tr>
+            <th>가족 간 이견</th>
+            <td>현재 운영이 가능한 상황에서 급격한 변화는 어머니 입장에서 불안하게 느껴질 수 있음. 따라서 준비 단계와 실행 단계를 분리해야 함.</td>
+          </tr>
+          <tr>
+            <th>민원 집중</th>
+            <td>평일 즉시 대응이 어렵기 때문에, 긴급/비긴급을 구분하고 카톡 접수 원칙을 세워야 함.</td>
+          </tr>
+          <tr>
+            <th>시설 훼손</th>
+            <td>입주 규칙 고지, 추가 인원 금지, 파손 비용 청구 원칙을 명확히 하여 관리.</td>
+          </tr>
+          <tr>
+            <th>운영 공백</th>
+            <td>문서화와 템플릿화가 선행되면 수술 이후에도 신속하게 운영 전환이 가능함.</td>
+          </tr>
+        </table>
+
+        <h2>11. 가족에게 드리는 제안</h2>
+        <h3>어머니께</h3>
+        <p>지금 당장 운영 방식을 뒤엎자는 뜻이 아니다. 현재 운영 방식이 유지되는 동안은 그대로 두되, 수술 이후 어머니 부담을 줄이기 위해 내가 이어받을 수 있는 구조를 미리 준비하자는 제안이다.</p>
+
+        <h3>아내에게</h3>
+        <p>이 사업은 단순한 부업이 아니라, 장기적으로 직장을 대체할 수 있는 현실적인 본업 후보로 보고 있다. 다만 감정적으로 덤비지 않고, 수술 이후부터 단계적으로 전환해 수익성과 지속 가능성을 검증하는 방식으로 접근하려 한다.</p>
+
+        <h2>12. 최종 결론</h2>
+        <div class="lead">
+          현재 모텔은 “당장 뜯어고쳐야 하는 사업”이 아니라, <strong>조금만 구조를 바꾸면 장기적으로 안정적인 본업 사업이 될 수 있는 자산</strong>이다.
+          따라서 지금의 최선은 즉시 개편이 아니라,
+          <strong>수술 전까지 준비하고, 수술 직후부터 내 중심의 시스템 운영으로 단계적으로 전환하는 것</strong>이다.
+        </div>
+
+        <h3>핵심 결론 3가지</h3>
+        <ul>
+          <li>지금은 바꾸는 시기가 아니라 준비하는 시기다.</li>
+          <li>수술 이후에는 전 객실 월방화, 카톡 비대면 운영, 입금 기반 처리, 주말 집중 운영 구조로 전환한다.</li>
+          <li>운영이 안정되면 직장을 대체할 수 있는 본업 사업으로 발전시킨다.</li>
+        </ul>
+
+        <div class="footer">
+          본 문서는 가족 논의를 위한 내부 검토용 초안입니다. 실제 적용 시에는 수금 방식, 입주 규칙, 숙박업 관련 법적 이슈, 시설 유지보수 범위 등을 별도로 검토하는 것이 필요합니다.
+        </div>
+      </section>
+    
+<section class="content">
+  <h2>부록. 수술 이후 1인 운영 계획 (핵심 요약)</h2>
+
+  <div class="lead">
+    본 섹션은 수술 이후 내가 단독으로 모텔을 운영하는 구체적인 방식에 대한 설명이다.
+    핵심은 “평일 최소 개입 + 주말 집중 운영” 구조이다.
+  </div>
+
+  <h3>1. 운영 시간 구조</h3>
+  <table>
+    <tr><th>평일</th><td>주 1회 저녁 7~10시 (문의/수금/정리)</td></tr>
+    <tr><th>주말</th><td>토요일 저녁 ~ 일요일 저녁 집중 운영</td></tr>
+  </table>
+
+  <h3>2. 주간 운영 방식</h3>
+  <div class="grid-2">
+    <div>
+      <h4>평일</h4>
+      <ul>
+        <li>카톡 문의 응답</li>
+        <li>입금 확인</li>
+        <li>미납자 체크</li>
+        <li>간단 민원 대응</li>
+      </ul>
+    </div>
+    <div>
+      <h4>주말</h4>
+      <ul>
+        <li>청소 (신청/공실)</li>
+        <li>시설 점검</li>
+        <li>민원 처리</li>
+        <li>입주 준비</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>3. 핵심 운영 원칙</h3>
+  <ul>
+    <li>입금 후 입주 (선입금 원칙)</li>
+    <li>전화 응대 없음 (카톡만)</li>
+    <li>청소는 신청제 (주말 진행)</li>
+    <li>즉시 대응하지 않음 (시간 정해 대응)</li>
+  </ul>
+
+  <h3>4. 주말 작업 체크 요약</h3>
+  <ul>
+    <li>공실/청소 대상 정리</li>
+    <li>청소 및 시설 점검</li>
+    <li>비품 보충</li>
+    <li>민원 해결</li>
+    <li>입주 세팅 완료</li>
+  </ul>
+
+  <h3>5. 반드시 준비할 것</h3>
+  <ul>
+    <li>소방안전관리자 자격 취득</li>
+    <li>사업용 계좌 및 수금 시스템 구축</li>
+    <li>세금 신고 체계 정리</li>
+    <li>공과금 자동이체</li>
+    <li>비품 및 거래처 관리</li>
+  </ul>
+
+  <div class="highlight">
+    핵심 메시지: “지금보다 더 힘들게 하는 것이 아니라, 같은 구조를 더 적은 노동으로 운영하기 위한 전환이다.”
+  </div>
+</section>
+
+
+<section class="content">
+  <h2>부록. 어머니 협조 요청사항 (운영 노하우 정리)</h2>
+  <div class="lead">
+    본 항목은 수술 이후 안정적인 운영을 위해, 현재 어머니께서 가지고 계신 현장 경험과 판단 기준을 사전에 정리하기 위한 협조 요청 내용입니다.
+    운영 방식을 바꾸기 위한 것이 아니라, <strong>현재 운영 방식을 그대로 이어받기 위한 준비 과정</strong>입니다.
+  </div>
+
+  <h3>1. 입주자 판단 기준 공유 요청</h3>
+  <ul>
+    <li>받으면 안 되는 손님의 특징</li>
+    <li>괜찮은 손님의 특징</li>
+    <li>첫 인상에서 중요하게 보는 요소</li>
+    <li>과거 문제 있었던 유형</li>
+  </ul>
+
+  <h3>2. 문제 상황 대응 방식</h3>
+  <ul>
+    <li>소음 발생 시 대응 방법</li>
+    <li>연체 발생 시 대응 기준</li>
+    <li>쓰레기/위생 문제 대응 방식</li>
+    <li>갈등 상황 시 해결 방식</li>
+  </ul>
+
+  <h3>3. 청소 기준</h3>
+  <ul>
+    <li>청소를 해줘야 하는 기준</li>
+    <li>그냥 두는 기준</li>
+    <li>문제가 되는 객실 유형</li>
+  </ul>
+
+  <h3>4. 수금 및 돈 관리 기준</h3>
+  <ul>
+    <li>연체를 허용하는 기준</li>
+    <li>강하게 대응해야 하는 기준</li>
+    <li>요금 조정/할인 기준</li>
+  </ul>
+
+  <h3>5. 일상 운영 루틴</h3>
+  <ul>
+    <li>하루/주간 반복 업무</li>
+    <li>꼭 확인해야 하는 사항</li>
+    <li>놓치면 문제가 생기는 부분</li>
+  </ul>
+
+  <div class="highlight">
+    이 과정은 운영 방식을 바꾸기 위한 것이 아니라, 어머니께서 해오신 방식을 그대로 이어받기 위한 준비입니다.
+  </div>
+</section>
+
+</article>
+  </div>
+</body>
+</html>
